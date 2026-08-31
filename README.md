@@ -1,16 +1,31 @@
-## Hi there 👋
+Hi, I'm Maryam Mahmood 
 
-<!--
-**maryammahmood-ship-it/maryammahmood-ship-it** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BS Bioinformatics Student  
+Computational Biology & Bioinformatics  
+Python | R | Linux  
+Transcriptomics | Genomics | Systems Biology  
 
-Here are some ideas to get you started:
+Research Interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Transcriptomic data analysis
+- Comparative genomics
+- Genomic data analysis
+- Systems biology
+- Reproducible bioinformatics workflows
+
+Projects
+
+🌱 Cotton Transcriptomic Meta-Analysis
+Comparative analysis of cotton transcriptomic responses to salt stress and bacterial blight using differential expression analysis, meta-analysis, functional enrichment, and protein–protein interaction network analysis.
+
+🦠 Klebsiella pneumoniae Comparative Genomics
+Comparative genomic analysis focusing on core and accessory genomes, antimicrobial resistance, virulence-associated genes, and phylogenetic relationships.
+
+🧬 Nipah Virus Immunoinformatics
+A computational pipeline for Nipah virus genomic analysis and multi-epitope vaccine design.
+
+Tools & Technologies
+`Python` `R` `Linux` `Git` `GitHub` `RNA-seq` `DESeq2` `HISAT2` `SAMtools` `featureCounts` `Biopython` `NCBI` `SRA` `STRING`
+
+📌 Building computational skills through research and reproducible bioinformatics projects.
+
