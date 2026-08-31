@@ -1,31 +1,33 @@
-Hi, I'm Maryam Mahmood 
+# Nipah Virus Immunoinformatics
 
-BS Bioinformatics Student  
-Computational Biology & Bioinformatics  
-Python | R | Linux  
-Transcriptomics | Genomics | Systems Biology  
+## Overview
 
-Research Interests
+This project presents a computational immunoinformatics workflow for the analysis of Nipah virus (NiV) genomic information and the design of a multi-epitope vaccine candidate.
 
-- Transcriptomic data analysis
-- Comparative genomics
-- Genomic data analysis
-- Systems biology
-- Reproducible bioinformatics workflows
+The project was developed as an in silico bioinformatics study to explore viral genomic and protein-level information and identify potential antigenic targets for vaccine design.
 
-Projects
+## Objectives
 
-🌱 Cotton Transcriptomic Meta-Analysis
-Comparative analysis of cotton transcriptomic responses to salt stress and bacterial blight using differential expression analysis, meta-analysis, functional enrichment, and protein–protein interaction network analysis.
+- Analyze Nipah virus genomic information using computational approaches.
+- Identify and evaluate relevant viral protein targets.
+- Predict potential B-cell and T-cell epitopes.
+- Evaluate selected epitopes using immunoinformatics-based analyses.
+- Construct a multi-epitope vaccine candidate.
+- Perform computational evaluation of the designed vaccine candidate.
 
-🦠 Klebsiella pneumoniae Comparative Genomics
-Comparative genomic analysis focusing on core and accessory genomes, antimicrobial resistance, virulence-associated genes, and phylogenetic relationships.
-
-🧬 Nipah Virus Immunoinformatics
-A computational pipeline for Nipah virus genomic analysis and multi-epitope vaccine design.
-
-Tools & Technologies
-`Python` `R` `Linux` `Git` `GitHub` `RNA-seq` `DESeq2` `HISAT2` `SAMtools` `featureCounts` `Biopython` `NCBI` `SRA` `STRING`
-
-📌 Building computational skills through research and reproducible bioinformatics projects.
-
+## Workflow
+Nipah Virus Sequence/Data
+          ↓
+Sequence & Protein Analysis
+          ↓
+Antigenic Protein Selection
+          ↓
+B-cell Epitope Prediction
+          ↓
+T-cell Epitope Prediction
+          ↓
+Epitope Screening
+          ↓
+Multi-Epitope Vaccine Design
+          ↓
+In Silico Evaluation
